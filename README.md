@@ -33,7 +33,7 @@ Focused on secure SDLC, threat modeling, SAST/DAST in CI/CD, and developer tooli
 |---|---|---|---|
 | [**waf-steward**](https://github.com/saeedzarbi/waf-steward) ([PyPI](https://pypi.org/project/waf-steward/)) | Read-only, on-prem WAF log triage and policy auditing | Narrow exception proposals; never changes the device | Python |
 | [**mcp-fault**](https://github.com/saeedzarbi/mcp-fault) ([PyPI](https://pypi.org/project/mcp-fault/)) | Fault-injection proxy for testing MCP server reliability | Seeded, repeatable faults; catches duplicate side effects from retries in CI | Python |
-| [**agent-aegis**](https://github.com/saeedzarbi/agent-aegis) ([PyPI](https://pypi.org/project/agent-aegis/)) | In-process guardrails for tool-calling agents | Policy enforcement, PII/PCI masking, hash-chained audit log | Python |
+| [**agent-aegis**](https://github.com/saeedzarbi/agent-aegis) | In-process guardrails for tool-calling agents | Policy enforcement, PII/PCI masking, hash-chained audit log | Python |
 | [**prompt-aegis**](https://github.com/saeedzarbi/prompt-aegis) | Masks secrets and PII before they reach AI chat sites | Local-only browser extension, no telemetry | TypeScript |
 | [**agent-handoff**](https://github.com/saeedzarbi/agent-handoff) | Converts coding-agent session logs into structured handoff specs | CLI for moving work between coding agents | Python |
 | [**agent-skills**](https://github.com/saeedzarbi/agent-skills) | Reusable skills for AI coding agents | Security, threat modeling, and architecture | SKILL.md |
