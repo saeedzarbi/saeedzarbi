@@ -4,16 +4,14 @@
 
 <img src="https://img.shields.io/badge/%20-10B981?style=flat-square" height="4" width="440" alt="" />
 
-<p><b>Application Security &amp; Backend Engineer</b><br>
-Tehran, Iran</p>
+<p><b>Application Security &amp; Backend Engineer</b></p>
 
 <p>Python backend and AppSec engineer working on banking and payment systems.<br>
 Focused on secure SDLC, threat modeling, SAST/DAST in CI/CD, and developer tooling for AI agents and MCP.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/saeedzarbi">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://medium.com/@saeedzarbi95">Medium</a> &nbsp;·&nbsp;
-  <a href="https://myfishi.ir">Fishi</a>
+  <a href="https://medium.com/@saeedzarbi95">Medium</a>
 </p>
 
 </div>
@@ -26,7 +24,7 @@ Focused on secure SDLC, threat modeling, SAST/DAST in CI/CD, and developer tooli
   Secure SDLC and CI/CD SAST/DAST (5+ services), pentesting (30+ services), threat modeling, and payment fraud detection.
 - **Technical Lead**, Khayam Software Development *(Oct 2024 – Present)*
   Backend architecture and DevOps for a real-estate platform (Django/DRF, PostgreSQL, Redis, Celery), leading 5–10 engineers, architecture/security CI gates (Semgrep, import-linter), and LLM/MCP integrations.
-- **Penetration Testing & Security Specialist**, Sourin Dadeh Pardazan *(Mar 2023 – Sep 2024)* & Parnian Dadeh Pardazan *(Oct 2021 – Mar 2023)*
+- **Penetration Testing & Security Specialist**, Sourin Dadeh Pardazan *(Oct 2021 – Sep 2024)*
   Web, API, and network penetration testing (OWASP Top 10, CVSS reporting).
 
 ## Selected Projects
@@ -40,7 +38,7 @@ Focused on secure SDLC, threat modeling, SAST/DAST in CI/CD, and developer tooli
 | [**agent-handoff**](https://github.com/saeedzarbi/agent-handoff) | Converts coding-agent session logs into structured handoff specs | CLI for moving work between coding agents | Python |
 | [**agent-skills**](https://github.com/saeedzarbi/agent-skills) | Reusable skills for AI coding agents | Security, threat modeling, and architecture | SKILL.md |
 | [**conformal-perceptual-shielding**](https://github.com/saeedzarbi/conformal-perceptual-shielding) | Research code for *Conformal Perceptual Shielding for Adaptive Bitrate Streaming* | Simulator, shields, and evaluation scripts | Python |
-| [**Fishi**](https://myfishi.ir) | Verifies card-to-card payment receipts from Telegram, Bale, and Rubika | Perceptual hashing and fraud rules for duplicate receipts | FastAPI, ARQ, PostgreSQL, Redis |
+| **Fishi** | Verifies card-to-card payment receipts from Telegram, Bale, and Rubika | Perceptual hashing and fraud rules for duplicate receipts | FastAPI, ARQ, PostgreSQL, Redis |
 
 ## Tech Stack
 
