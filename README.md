@@ -73,9 +73,8 @@ Focused on secure SDLC, threat modeling, SAST/DAST in CI/CD, and developer tooli
 - **M.Sc. Computer Engineering** (Secure Computing & Networking), University of Tabriz *(2018 – 2020)* · **B.Sc. Computer Science** *(2014 – 2018)*
 - Publications in VANET authentication and privacy-preserving group-key schemes (2020, 2021).
 
-## GitHub Stats
+## Top Languages
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=saeedzarbi&theme=dark&background=0B0B0C&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=9CA3AF" alt="GitHub streak" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=saeedzarbi&layout=compact&hide_border=true&bg_color=0B0B0C&title_color=10B981&text_color=E5E7EB" alt="Top languages" />
 </div>
